@@ -1,0 +1,26 @@
+# Environnements virtuels
+ia-env/
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Fichiers système / éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Modèles lourds (décommente si tu ne veux PAS versionner les modèles)
+# *.keras
+# *.h5
